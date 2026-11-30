@@ -38,4 +38,4 @@ print(hero.status()) # link has 0 HP
 print(boss.status()) # ganondorf has 250 HP (completely unaffected!)
 
 hero.attack(boss, 40)
-print(boss.status())
+print(boss.status()) # ganondorf has 210 HP
