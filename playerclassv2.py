@@ -93,4 +93,4 @@ print(boss.status()) # ganondorf has 156 HP
 
 hero.equip(master_sword)
 hero.attack(boss) # 10 + 40 = 50 damage!
-print(boss.status()) # ganondorf has 136 HP
+print(boss.status()) # ganondorf has 106 HP
