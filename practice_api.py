@@ -1,7 +1,7 @@
 import requests
 
 pokemon_name = input("Enter a Pokémon name: ").lower().strip()
-url = f"https://pokeapi.co{pokemon_name}"
+url = f"https://pokeapi.co/api/v2/pokemon/{pokemon_name}"
 response = requests.get(url)
 
 if response.status_code == 200:
@@ -20,4 +20,4 @@ if response.status_code == 200:
 
 else:
     print(f"Could not find '{pokemon_name}'. (Error code: {response.status_code})")
-    
+
