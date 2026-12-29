@@ -1,3 +1,4 @@
+# api and json practice
 import requests
 
 pokemon_name = input("Enter a Pokémon name: ").lower().strip()
