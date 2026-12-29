@@ -19,11 +19,16 @@ cursor.execute("INSERT INTO games (title, platform, minutes) VALUES (?, ?, ?)", 
 cursor.execute("INSERT INTO games (title, platform, minutes) VALUES (?, ?, ?)", ("Pokemon Platinum", "3DS", 3200))
 cursor.execute("INSERT INTO games (title, platform, minutes) VALUES (?, ?, ?)", ("Hollow Knight", "Steam", 2800))
 
+#UPDATE
+#cursor.execute("UPDATE games SET minutes = ? WHERE title = ?", (10000, "Zelda: Tears of the Kingdom"))
+#cursor.execute("DELETE FROM games WHERE id = ?", (2,))
+
 #COMMIT
 connection.commit()
 
 #SELECT
 cursor.execute("SELECT id, title, platform, minutes FROM games ORDER BY minutes DESC")
+#cursor.execute("SELECT * FROM games WHERE platform = ?", ("Steam",))
 rows = cursor.fetchall()
 
 print("--- My Games ---")
